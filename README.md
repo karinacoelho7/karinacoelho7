@@ -23,11 +23,11 @@ Sou Krina coelho, estou estudando Análise e Desenvolvimento de Sistemas e atual
 ---
 
 ## 📊 Estatísticas no GitHub
-
+karinacoelho7
 <div align="center">
   <a href="https://github.com/karinacoelho7">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=higorber&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=higorber&layout=compact&langs_count=7&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=karinacoelho&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=&layout=compact&langs_count=7&theme=tokyonight"/>
 </div>
 
 ---
